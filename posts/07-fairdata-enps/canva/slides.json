@@ -1,0 +1,1438 @@
+[
+ {
+  "fundo": "rgb(237, 236, 229)",
+  "formas": [
+   {
+    "x": 116,
+    "y": 206,
+    "w": 780,
+    "h": 558.25,
+    "raio": 0,
+    "fundo": "rgb(255, 255, 255)",
+    "borda": null
+   },
+   {
+    "x": 456.8125,
+    "y": 1048.109375,
+    "w": 426.109375,
+    "h": 128,
+    "raio": 0,
+    "fundo": "rgb(255, 190, 37)",
+    "borda": null
+   }
+  ],
+  "imagens": [
+   {
+    "x": 128,
+    "y": 218,
+    "w": 756,
+    "h": 534.25,
+    "src": "img/painel-topo.png"
+   },
+   {
+    "x": 96,
+    "y": 864.109375,
+    "w": 72,
+    "h": 72,
+    "src": "../assets/logos/fairdata.png"
+   }
+  ],
+  "textos": [
+   {
+    "x": 96,
+    "y": 52,
+    "w": 121.640625,
+    "h": 28,
+    "linhas": 1,
+    "larguraBloco": 888,
+    "esquerdaBloco": 96,
+    "alinhamento": "start",
+    "entrelinha": 26.4,
+    "runs": [
+     {
+      "txt": "@fairjob.br",
+      "cor": "rgb(74, 72, 70)",
+      "peso": "600",
+      "italico": false,
+      "fonte": "Onest, sans-serif",
+      "tam": 22,
+      "esp": 0.44
+     }
+    ]
+   },
+   {
+    "x": 120,
+    "y": 798.25,
+    "w": 389.6875,
+    "h": 25,
+    "linhas": 1,
+    "larguraBloco": 864,
+    "esquerdaBloco": 120,
+    "alinhamento": "start",
+    "entrelinha": 24,
+    "runs": [
+     {
+      "txt": "Exemplo de painel da plataforma fairdata",
+      "cor": "rgb(74, 72, 70)",
+      "peso": "600",
+      "italico": false,
+      "fonte": "Onest, sans-serif",
+      "tam": 20,
+      "esp": 0
+     }
+    ]
+   },
+   {
+    "x": 186,
+    "y": 885.109375,
+    "w": 556.015625,
+    "h": 30,
+    "linhas": 1,
+    "larguraBloco": 888,
+    "esquerdaBloco": 96,
+    "alinhamento": "start",
+    "entrelinha": 28.799999999999997,
+    "runs": [
+     {
+      "txt": "INTELIGÊNCIA DE DADOS DE PESSOAS",
+      "cor": "rgb(133, 101, 13)",
+      "peso": "800",
+      "italico": false,
+      "fonte": "Onest, sans-serif",
+      "tam": 24,
+      "esp": 2.88
+     }
+    ]
+   },
+   {
+    "x": 96,
+    "y": 948.109375,
+    "w": 772.921875,
+    "h": 228,
+    "linhas": 2,
+    "larguraBloco": 888,
+    "esquerdaBloco": 96,
+    "alinhamento": "start",
+    "entrelinha": 100,
+    "runs": [
+     {
+      "txt": "O eNPS caiu três pontos. ",
+      "cor": "rgb(43, 42, 40)",
+      "peso": "800",
+      "italico": false,
+      "fonte": "Onest, sans-serif",
+      "tam": 100,
+      "esp": -3
+     },
+     {
+      "txt": "E agora?",
+      "cor": "rgb(43, 42, 40)",
+      "peso": "800",
+      "italico": false,
+      "fonte": "Onest, sans-serif",
+      "tam": 100,
+      "esp": -3
+     }
+    ]
+   },
+   {
+    "x": 96,
+    "y": 1193.109375,
+    "w": 837.796875,
+    "h": 43,
+    "linhas": 1,
+    "larguraBloco": 888,
+    "esquerdaBloco": 96,
+    "alinhamento": "start",
+    "entrelinha": 45.9,
+    "runs": [
+     {
+      "txt": "O número avisa que algo mudou. Não diz o que fazer.",
+      "cor": "rgb(74, 72, 70)",
+      "peso": "400",
+      "italico": false,
+      "fonte": "Onest, sans-serif",
+      "tam": 34,
+      "esp": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "fundo": "rgb(117, 113, 112)",
+  "formas": [
+   {
+    "x": 96,
+    "y": 1160.328125,
+    "w": 785.90625,
+    "h": 82,
+    "raio": 0,
+    "fundo": "rgb(255, 190, 37)",
+    "borda": null
+   }
+  ],
+  "imagens": [],
+  "textos": [
+   {
+    "x": 96,
+    "y": 52,
+    "w": 121.640625,
+    "h": 28,
+    "linhas": 1,
+    "larguraBloco": 888,
+    "esquerdaBloco": 96,
+    "alinhamento": "start",
+    "entrelinha": 26.4,
+    "runs": [
+     {
+      "txt": "@fairjob.br",
+      "cor": "rgb(244, 242, 238)",
+      "peso": "600",
+      "italico": false,
+      "fonte": "Onest, sans-serif",
+      "tam": 22,
+      "esp": 0.44
+     }
+    ]
+   },
+   {
+    "x": 96,
+    "y": 150,
+    "w": 316.703125,
+    "h": 30,
+    "linhas": 1,
+    "larguraBloco": 888,
+    "esquerdaBloco": 96,
+    "alinhamento": "start",
+    "entrelinha": 28.799999999999997,
+    "runs": [
+     {
+      "txt": "O QUE O NÚMERO DIZ",
+      "cor": "rgb(255, 190, 37)",
+      "peso": "800",
+      "italico": false,
+      "fonte": "Onest, sans-serif",
+      "tam": 24,
+      "esp": 2.88
+     }
+    ]
+   },
+   {
+    "x": 96,
+    "y": 194,
+    "w": 732.734375,
+    "h": 359,
+    "linhas": 4,
+    "larguraBloco": 888,
+    "esquerdaBloco": 96,
+    "alinhamento": "start",
+    "entrelinha": 84,
+    "runs": [
+     {
+      "txt": "eNPS, pesquisa de clima e termômetro semanal medem ",
+      "cor": "rgb(255, 255, 255)",
+      "peso": "800",
+      "italico": false,
+      "fonte": "Onest, sans-serif",
+      "tam": 84,
+      "esp": -2.52
+     },
+     {
+      "txt": "percepção.",
+      "cor": "rgb(255, 190, 37)",
+      "peso": "800",
+      "italico": false,
+      "fonte": "Onest, sans-serif",
+      "tam": 84,
+      "esp": -2.52
+     }
+    ]
+   },
+   {
+    "x": 96,
+    "y": 587,
+    "w": 872.53125,
+    "h": 49,
+    "linhas": 1,
+    "larguraBloco": 888,
+    "esquerdaBloco": 96,
+    "alinhamento": "start",
+    "entrelinha": 52.44,
+    "runs": [
+     {
+      "txt": "Dizem que o engajamento caiu. É um bom alarme.",
+      "cor": "rgb(244, 242, 238)",
+      "peso": "400",
+      "italico": false,
+      "fonte": "Onest, sans-serif",
+      "tam": 38,
+      "esp": 0
+     }
+    ]
+   },
+   {
+    "x": 104.953125,
+    "y": 1160.328125,
+    "w": 768,
+    "h": 82,
+    "linhas": 1,
+    "larguraBloco": 888,
+    "esquerdaBloco": 96,
+    "alinhamento": "start",
+    "entrelinha": 71.68,
+    "runs": [
+     {
+      "txt": "Alarme não é diagnóstico.",
+      "cor": "rgb(43, 42, 40)",
+      "peso": "800",
+      "italico": false,
+      "fonte": "Onest, sans-serif",
+      "tam": 64,
+      "esp": -1.28
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "fundo": "rgb(237, 236, 229)",
+  "formas": [
+   {
+    "x": 96,
+    "y": 598.875,
+    "w": 138,
+    "h": 138,
+    "raio": 10,
+    "fundo": "rgba(255, 190, 37, 0.22)",
+    "borda": null
+   },
+   {
+    "x": 246,
+    "y": 598.875,
+    "w": 138,
+    "h": 138,
+    "raio": 10,
+    "fundo": "rgba(255, 190, 37, 0.5)",
+    "borda": null
+   },
+   {
+    "x": 396,
+    "y": 598.875,
+    "w": 138,
+    "h": 138,
+    "raio": 10,
+    "fundo": "rgba(255, 190, 37, 0.22)",
+    "borda": null
+   },
+   {
+    "x": 546,
+    "y": 598.875,
+    "w": 138,
+    "h": 138,
+    "raio": 10,
+    "fundo": "rgba(255, 190, 37, 0.22)",
+    "borda": null
+   },
+   {
+    "x": 696,
+    "y": 598.875,
+    "w": 138,
+    "h": 138,
+    "raio": 10,
+    "fundo": "rgba(255, 190, 37, 0.5)",
+    "borda": null
+   },
+   {
+    "x": 846,
+    "y": 598.875,
+    "w": 138,
+    "h": 138,
+    "raio": 10,
+    "fundo": "rgba(255, 190, 37, 0.22)",
+    "borda": null
+   },
+   {
+    "x": 96,
+    "y": 748.875,
+    "w": 138,
+    "h": 138,
+    "raio": 10,
+    "fundo": "rgba(255, 190, 37, 0.5)",
+    "borda": null
+   },
+   {
+    "x": 246,
+    "y": 748.875,
+    "w": 138,
+    "h": 138,
+    "raio": 10,
+    "fundo": "rgba(255, 190, 37, 0.22)",
+    "borda": null
+   },
+   {
+    "x": 396,
+    "y": 748.875,
+    "w": 138,
+    "h": 138,
+    "raio": 10,
+    "fundo": "rgba(255, 190, 37, 0.22)",
+    "borda": null
+   },
+   {
+    "x": 546,
+    "y": 748.875,
+    "w": 138,
+    "h": 138,
+    "raio": 10,
+    "fundo": "rgba(255, 190, 37, 0.5)",
+    "borda": null
+   },
+   {
+    "x": 696,
+    "y": 748.875,
+    "w": 138,
+    "h": 138,
+    "raio": 10,
+    "fundo": "rgba(255, 190, 37, 0.22)",
+    "borda": null
+   },
+   {
+    "x": 846,
+    "y": 748.875,
+    "w": 138,
+    "h": 138,
+    "raio": 10,
+    "fundo": "rgba(255, 190, 37, 0.22)",
+    "borda": null
+   },
+   {
+    "x": 96,
+    "y": 898.875,
+    "w": 138,
+    "h": 138,
+    "raio": 10,
+    "fundo": "rgba(255, 190, 37, 0.22)",
+    "borda": null
+   },
+   {
+    "x": 246,
+    "y": 898.875,
+    "w": 138,
+    "h": 138,
+    "raio": 10,
+    "fundo": "rgba(255, 190, 37, 0.22)",
+    "borda": null
+   },
+   {
+    "x": 396,
+    "y": 898.875,
+    "w": 138,
+    "h": 138,
+    "raio": 10,
+    "fundo": "rgb(117, 113, 112)",
+    "borda": null
+   },
+   {
+    "x": 546,
+    "y": 898.875,
+    "w": 138,
+    "h": 138,
+    "raio": 10,
+    "fundo": "rgba(255, 190, 37, 0.22)",
+    "borda": null
+   },
+   {
+    "x": 696,
+    "y": 898.875,
+    "w": 138,
+    "h": 138,
+    "raio": 10,
+    "fundo": "rgba(255, 190, 37, 0.22)",
+    "borda": null
+   },
+   {
+    "x": 846,
+    "y": 898.875,
+    "w": 138,
+    "h": 138,
+    "raio": 10,
+    "fundo": "rgba(255, 190, 37, 0.5)",
+    "borda": null
+   },
+   {
+    "x": 96,
+    "y": 1048.875,
+    "w": 138,
+    "h": 138,
+    "raio": 10,
+    "fundo": "rgba(255, 190, 37, 0.5)",
+    "borda": null
+   },
+   {
+    "x": 246,
+    "y": 1048.875,
+    "w": 138,
+    "h": 138,
+    "raio": 10,
+    "fundo": "rgba(255, 190, 37, 0.22)",
+    "borda": null
+   },
+   {
+    "x": 396,
+    "y": 1048.875,
+    "w": 138,
+    "h": 138,
+    "raio": 10,
+    "fundo": "rgba(255, 190, 37, 0.22)",
+    "borda": null
+   },
+   {
+    "x": 546,
+    "y": 1048.875,
+    "w": 138,
+    "h": 138,
+    "raio": 10,
+    "fundo": "rgba(255, 190, 37, 0.22)",
+    "borda": null
+   },
+   {
+    "x": 696,
+    "y": 1048.875,
+    "w": 138,
+    "h": 138,
+    "raio": 10,
+    "fundo": "rgba(255, 190, 37, 0.5)",
+    "borda": null
+   },
+   {
+    "x": 846,
+    "y": 1048.875,
+    "w": 138,
+    "h": 138,
+    "raio": 10,
+    "fundo": "rgba(255, 190, 37, 0.22)",
+    "borda": null
+   },
+   {
+    "x": 96,
+    "y": 1198.875,
+    "w": 138,
+    "h": 138,
+    "raio": 10,
+    "fundo": "rgba(255, 190, 37, 0.22)",
+    "borda": null
+   },
+   {
+    "x": 246,
+    "y": 1198.875,
+    "w": 138,
+    "h": 138,
+    "raio": 10,
+    "fundo": "rgba(255, 190, 37, 0.5)",
+    "borda": null
+   },
+   {
+    "x": 396,
+    "y": 1198.875,
+    "w": 138,
+    "h": 138,
+    "raio": 10,
+    "fundo": "rgba(255, 190, 37, 0.22)",
+    "borda": null
+   },
+   {
+    "x": 546,
+    "y": 1198.875,
+    "w": 138,
+    "h": 138,
+    "raio": 10,
+    "fundo": "rgba(255, 190, 37, 0.22)",
+    "borda": null
+   },
+   {
+    "x": 696,
+    "y": 1198.875,
+    "w": 138,
+    "h": 138,
+    "raio": 10,
+    "fundo": "rgba(255, 190, 37, 0.22)",
+    "borda": null
+   },
+   {
+    "x": 846,
+    "y": 1198.875,
+    "w": 138,
+    "h": 138,
+    "raio": 10,
+    "fundo": "rgba(255, 190, 37, 0.22)",
+    "borda": null
+   }
+  ],
+  "imagens": [],
+  "textos": [
+   {
+    "x": 96,
+    "y": 52,
+    "w": 121.640625,
+    "h": 28,
+    "linhas": 1,
+    "larguraBloco": 888,
+    "esquerdaBloco": 96,
+    "alinhamento": "start",
+    "entrelinha": 26.4,
+    "runs": [
+     {
+      "txt": "@fairjob.br",
+      "cor": "rgb(74, 72, 70)",
+      "peso": "600",
+      "italico": false,
+      "fonte": "Onest, sans-serif",
+      "tam": 22,
+      "esp": 0.44
+     }
+    ]
+   },
+   {
+    "x": 96,
+    "y": 150,
+    "w": 231.890625,
+    "h": 30,
+    "linhas": 1,
+    "larguraBloco": 888,
+    "esquerdaBloco": 96,
+    "alinhamento": "start",
+    "entrelinha": 28.799999999999997,
+    "runs": [
+     {
+      "txt": "O QUE FALTA · 1",
+      "cor": "rgb(133, 101, 13)",
+      "peso": "800",
+      "italico": false,
+      "fonte": "Onest, sans-serif",
+      "tam": 24,
+      "esp": 2.88
+     }
+    ]
+   },
+   {
+    "x": 96,
+    "y": 193,
+    "w": 873.1875,
+    "h": 209,
+    "linhas": 2,
+    "larguraBloco": 888,
+    "esquerdaBloco": 96,
+    "alinhamento": "start",
+    "entrelinha": 92,
+    "runs": [
+     {
+      "txt": "Não diz ",
+      "cor": "rgb(43, 42, 40)",
+      "peso": "800",
+      "italico": false,
+      "fonte": "Onest, sans-serif",
+      "tam": 92,
+      "esp": -2.76
+     },
+     {
+      "txt": "em qual área",
+      "cor": "rgb(133, 101, 13)",
+      "peso": "800",
+      "italico": false,
+      "fonte": "Onest, sans-serif",
+      "tam": 92,
+      "esp": -2.76
+     },
+     {
+      "txt": " caiu.",
+      "cor": "rgb(43, 42, 40)",
+      "peso": "800",
+      "italico": false,
+      "fonte": "Onest, sans-serif",
+      "tam": 92,
+      "esp": -2.76
+     }
+    ]
+   },
+   {
+    "x": 96,
+    "y": 435,
+    "w": 827.34375,
+    "h": 101.4375,
+    "linhas": 2,
+    "larguraBloco": 888,
+    "esquerdaBloco": 96,
+    "alinhamento": "start",
+    "entrelinha": 52.44,
+    "runs": [
+     {
+      "txt": "Todas as áreas? Uma unidade? Um turno? Sem saber onde, o plano vai para o lugar errado.",
+      "cor": "rgb(74, 72, 70)",
+      "peso": "400",
+      "italico": false,
+      "fonte": "Onest, sans-serif",
+      "tam": 38,
+      "esp": 0
+     }
+    ]
+   },
+   {
+    "x": 447.875,
+    "y": 926.875,
+    "w": 34.25,
+    "h": 82,
+    "linhas": 1,
+    "larguraBloco": 138,
+    "esquerdaBloco": 396,
+    "alinhamento": "start",
+    "entrelinha": 64,
+    "runs": [
+     {
+      "txt": "?",
+      "cor": "rgb(255, 190, 37)",
+      "peso": "800",
+      "italico": false,
+      "fonte": "Onest",
+      "tam": 64,
+      "esp": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "fundo": "rgb(237, 236, 229)",
+  "formas": [
+   {
+    "x": 96,
+    "y": 594.4375,
+    "w": 888,
+    "h": 1,
+    "raio": 0,
+    "fundo": "rgba(43, 42, 40, 0.18)",
+    "borda": null
+   },
+   {
+    "x": 136,
+    "y": 703.4375,
+    "w": 848,
+    "h": 1,
+    "raio": 0,
+    "fundo": "rgba(43, 42, 40, 0.18)",
+    "borda": null
+   },
+   {
+    "x": 136,
+    "y": 812.4375,
+    "w": 848,
+    "h": 1,
+    "raio": 0,
+    "fundo": "rgba(43, 42, 40, 0.18)",
+    "borda": null
+   },
+   {
+    "x": 136,
+    "y": 921.4375,
+    "w": 848,
+    "h": 1,
+    "raio": 0,
+    "fundo": "rgba(43, 42, 40, 0.18)",
+    "borda": null
+   },
+   {
+    "x": 136,
+    "y": 1030.4375,
+    "w": 848,
+    "h": 1,
+    "raio": 0,
+    "fundo": "rgba(43, 42, 40, 0.18)",
+    "borda": null
+   },
+   {
+    "x": 136,
+    "y": 1139.4375,
+    "w": 848,
+    "h": 1,
+    "raio": 0,
+    "fundo": "rgba(43, 42, 40, 0.18)",
+    "borda": null
+   }
+  ],
+  "imagens": [],
+  "textos": [
+   {
+    "x": 96,
+    "y": 52,
+    "w": 121.640625,
+    "h": 28,
+    "linhas": 1,
+    "larguraBloco": 888,
+    "esquerdaBloco": 96,
+    "alinhamento": "start",
+    "entrelinha": 26.4,
+    "runs": [
+     {
+      "txt": "@fairjob.br",
+      "cor": "rgb(74, 72, 70)",
+      "peso": "600",
+      "italico": false,
+      "fonte": "Onest, sans-serif",
+      "tam": 22,
+      "esp": 0.44
+     }
+    ]
+   },
+   {
+    "x": 96,
+    "y": 150,
+    "w": 235.734375,
+    "h": 30,
+    "linhas": 1,
+    "larguraBloco": 888,
+    "esquerdaBloco": 96,
+    "alinhamento": "start",
+    "entrelinha": 28.799999999999997,
+    "runs": [
+     {
+      "txt": "O QUE FALTA · 2",
+      "cor": "rgb(133, 101, 13)",
+      "peso": "800",
+      "italico": false,
+      "fonte": "Onest, sans-serif",
+      "tam": 24,
+      "esp": 2.88
+     }
+    ]
+   },
+   {
+    "x": 96,
+    "y": 195,
+    "w": 848.984375,
+    "h": 262,
+    "linhas": 3,
+    "larguraBloco": 888,
+    "esquerdaBloco": 96,
+    "alinhamento": "start",
+    "entrelinha": 80,
+    "runs": [
+     {
+      "txt": "Não diz ",
+      "cor": "rgb(43, 42, 40)",
+      "peso": "800",
+      "italico": false,
+      "fonte": "Onest, sans-serif",
+      "tam": 80,
+      "esp": -2.4
+     },
+     {
+      "txt": "com qual liderança",
+      "cor": "rgb(133, 101, 13)",
+      "peso": "800",
+      "italico": false,
+      "fonte": "Onest, sans-serif",
+      "tam": 80,
+      "esp": -2.4
+     },
+     {
+      "txt": ", nem por qual dimensão.",
+      "cor": "rgb(43, 42, 40)",
+      "peso": "800",
+      "italico": false,
+      "fonte": "Onest, sans-serif",
+      "tam": 80,
+      "esp": -2.4
+     }
+    ]
+   },
+   {
+    "x": 96,
+    "y": 491,
+    "w": 668.046875,
+    "h": 49,
+    "linhas": 1,
+    "larguraBloco": 888,
+    "esquerdaBloco": 96,
+    "alinhamento": "start",
+    "entrelinha": 52.44,
+    "runs": [
+     {
+      "txt": "Cada causa pede uma ação diferente.",
+      "cor": "rgb(74, 72, 70)",
+      "peso": "400",
+      "italico": false,
+      "fonte": "Onest, sans-serif",
+      "tam": 38,
+      "esp": 0
+     }
+    ]
+   },
+   {
+    "x": 180,
+    "y": 621.4375,
+    "w": 481.890625,
+    "h": 56,
+    "linhas": 1,
+    "larguraBloco": 848,
+    "esquerdaBloco": 136,
+    "alinhamento": "start",
+    "entrelinha": 52.8,
+    "runs": [
+     {
+      "txt": "Equilíbrio vida-trabalho",
+      "cor": "rgb(43, 42, 40)",
+      "peso": "700",
+      "italico": false,
+      "fonte": "Onest, sans-serif",
+      "tam": 44,
+      "esp": -0.44
+     }
+    ]
+   },
+   {
+    "x": 180,
+    "y": 730.4375,
+    "w": 281.25,
+    "h": 56,
+    "linhas": 1,
+    "larguraBloco": 848,
+    "esquerdaBloco": 136,
+    "alinhamento": "start",
+    "entrelinha": 52.8,
+    "runs": [
+     {
+      "txt": "Saúde mental",
+      "cor": "rgb(43, 42, 40)",
+      "peso": "700",
+      "italico": false,
+      "fonte": "Onest, sans-serif",
+      "tam": 44,
+      "esp": -0.44
+     }
+    ]
+   },
+   {
+    "x": 180,
+    "y": 839.4375,
+    "w": 204.65625,
+    "h": 56,
+    "linhas": 1,
+    "larguraBloco": 848,
+    "esquerdaBloco": 136,
+    "alinhamento": "start",
+    "entrelinha": 52.8,
+    "runs": [
+     {
+      "txt": "Liderança",
+      "cor": "rgb(43, 42, 40)",
+      "peso": "700",
+      "italico": false,
+      "fonte": "Onest, sans-serif",
+      "tam": 44,
+      "esp": -0.44
+     }
+    ]
+   },
+   {
+    "x": 180,
+    "y": 948.4375,
+    "w": 259.390625,
+    "h": 56,
+    "linhas": 1,
+    "larguraBloco": 848,
+    "esquerdaBloco": 136,
+    "alinhamento": "start",
+    "entrelinha": 52.8,
+    "runs": [
+     {
+      "txt": "Crescimento",
+      "cor": "rgb(43, 42, 40)",
+      "peso": "700",
+      "italico": false,
+      "fonte": "Onest, sans-serif",
+      "tam": 44,
+      "esp": -0.44
+     }
+    ]
+   },
+   {
+    "x": 180,
+    "y": 1057.4375,
+    "w": 197.875,
+    "h": 56,
+    "linhas": 1,
+    "larguraBloco": 848,
+    "esquerdaBloco": 136,
+    "alinhamento": "start",
+    "entrelinha": 52.8,
+    "runs": [
+     {
+      "txt": "Propósito",
+      "cor": "rgb(43, 42, 40)",
+      "peso": "700",
+      "italico": false,
+      "fonte": "Onest, sans-serif",
+      "tam": 44,
+      "esp": -0.44
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "fundo": "rgb(43, 42, 40)",
+  "formas": [],
+  "imagens": [],
+  "textos": [
+   {
+    "x": 96,
+    "y": 52,
+    "w": 121.640625,
+    "h": 28,
+    "linhas": 1,
+    "larguraBloco": 888,
+    "esquerdaBloco": 96,
+    "alinhamento": "start",
+    "entrelinha": 26.4,
+    "runs": [
+     {
+      "txt": "@fairjob.br",
+      "cor": "rgb(211, 207, 198)",
+      "peso": "600",
+      "italico": false,
+      "fonte": "Onest, sans-serif",
+      "tam": 22,
+      "esp": 0.44
+     }
+    ]
+   },
+   {
+    "x": 96,
+    "y": 150,
+    "w": 237.125,
+    "h": 30,
+    "linhas": 1,
+    "larguraBloco": 888,
+    "esquerdaBloco": 96,
+    "alinhamento": "start",
+    "entrelinha": 28.799999999999997,
+    "runs": [
+     {
+      "txt": "O QUE FALTA · 3",
+      "cor": "rgb(255, 190, 37)",
+      "peso": "800",
+      "italico": false,
+      "fonte": "Onest, sans-serif",
+      "tam": 24,
+      "esp": 2.88
+     }
+    ]
+   },
+   {
+    "x": 96,
+    "y": 193,
+    "w": 698.296875,
+    "h": 209,
+    "linhas": 2,
+    "larguraBloco": 888,
+    "esquerdaBloco": 96,
+    "alinhamento": "start",
+    "entrelinha": 92,
+    "runs": [
+     {
+      "txt": "Nem ",
+      "cor": "rgb(246, 244, 238)",
+      "peso": "800",
+      "italico": false,
+      "fonte": "Onest, sans-serif",
+      "tam": 92,
+      "esp": -2.76
+     },
+     {
+      "txt": "quanto isso custa.",
+      "cor": "rgb(255, 190, 37)",
+      "peso": "800",
+      "italico": false,
+      "fonte": "Onest, sans-serif",
+      "tam": 92,
+      "esp": -2.76
+     }
+    ]
+   },
+   {
+    "x": 96,
+    "y": 407,
+    "w": 556.359375,
+    "h": 357,
+    "linhas": 1,
+    "larguraBloco": 888,
+    "esquerdaBloco": 96,
+    "alinhamento": "start",
+    "entrelinha": 280,
+    "runs": [
+     {
+      "txt": "R$ ?",
+      "cor": "rgb(255, 190, 37)",
+      "peso": "800",
+      "italico": false,
+      "fonte": "Onest, sans-serif",
+      "tam": 280,
+      "esp": -14
+     }
+    ]
+   },
+   {
+    "x": 96,
+    "y": 1081.6875,
+    "w": 850.53125,
+    "h": 153.875,
+    "linhas": 3,
+    "larguraBloco": 888,
+    "esquerdaBloco": 96,
+    "alinhamento": "start",
+    "entrelinha": 52.44,
+    "runs": [
+     {
+      "txt": "Sem o custo financeiro, o RH não consegue priorizar nem defender o investimento diante do CFO.",
+      "cor": "rgb(211, 207, 198)",
+      "peso": "400",
+      "italico": false,
+      "fonte": "Onest, sans-serif",
+      "tam": 38,
+      "esp": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "fundo": "rgb(237, 236, 229)",
+  "formas": [
+   {
+    "x": 544.234375,
+    "y": 278,
+    "w": 386.390625,
+    "h": 107,
+    "raio": 0,
+    "fundo": "rgb(255, 190, 37)",
+    "borda": null
+   },
+   {
+    "x": 96,
+    "y": 567.8125,
+    "w": 477.65625,
+    "h": 94,
+    "raio": 47,
+    "fundo": "rgb(117, 113, 112)",
+    "borda": null
+   },
+   {
+    "x": 497.65625,
+    "y": 585.8125,
+    "w": 58,
+    "h": 58,
+    "raio": 29,
+    "fundo": "rgb(255, 190, 37)",
+    "borda": null
+   },
+   {
+    "x": 96,
+    "y": 705.8125,
+    "w": 888,
+    "h": 1,
+    "raio": 0,
+    "fundo": "rgba(43, 42, 40, 0.18)",
+    "borda": null
+   },
+   {
+    "x": 96,
+    "y": 783.8125,
+    "w": 888,
+    "h": 1,
+    "raio": 0,
+    "fundo": "rgba(43, 42, 40, 0.18)",
+    "borda": null
+   },
+   {
+    "x": 96,
+    "y": 861.8125,
+    "w": 888,
+    "h": 1,
+    "raio": 0,
+    "fundo": "rgba(43, 42, 40, 0.18)",
+    "borda": null
+   }
+  ],
+  "imagens": [
+   {
+    "x": 96,
+    "y": 1150,
+    "w": 88,
+    "h": 88,
+    "src": "../assets/logos/fairdata.png"
+   }
+  ],
+  "textos": [
+   {
+    "x": 96,
+    "y": 52,
+    "w": 121.640625,
+    "h": 28,
+    "linhas": 1,
+    "larguraBloco": 888,
+    "esquerdaBloco": 96,
+    "alinhamento": "start",
+    "entrelinha": 26.4,
+    "runs": [
+     {
+      "txt": "@fairjob.br",
+      "cor": "rgb(74, 72, 70)",
+      "peso": "600",
+      "italico": false,
+      "fonte": "Onest, sans-serif",
+      "tam": 22,
+      "esp": 0.44
+     }
+    ]
+   },
+   {
+    "x": 96,
+    "y": 150,
+    "w": 329.140625,
+    "h": 30,
+    "linhas": 1,
+    "larguraBloco": 888,
+    "esquerdaBloco": 96,
+    "alinhamento": "start",
+    "entrelinha": 28.799999999999997,
+    "runs": [
+     {
+      "txt": "FALE COM A FAIRDATA",
+      "cor": "rgb(133, 101, 13)",
+      "peso": "800",
+      "italico": false,
+      "fonte": "Onest, sans-serif",
+      "tam": 24,
+      "esp": 2.88
+     }
+    ]
+   },
+   {
+    "x": 96,
+    "y": 194,
+    "w": 822.875,
+    "h": 191,
+    "linhas": 2,
+    "larguraBloco": 888,
+    "esquerdaBloco": 96,
+    "alinhamento": "start",
+    "entrelinha": 84,
+    "runs": [
+     {
+      "txt": "O eNPS diz o quê. A fairdata diz ",
+      "cor": "rgb(43, 42, 40)",
+      "peso": "800",
+      "italico": false,
+      "fonte": "Onest, sans-serif",
+      "tam": 84,
+      "esp": -2.52
+     },
+     {
+      "txt": "o porquê.",
+      "cor": "rgb(43, 42, 40)",
+      "peso": "800",
+      "italico": false,
+      "fonte": "Onest, sans-serif",
+      "tam": 84,
+      "esp": -2.52
+     }
+    ]
+   },
+   {
+    "x": 96,
+    "y": 419,
+    "w": 887.140625,
+    "h": 89.90625,
+    "linhas": 2,
+    "larguraBloco": 888,
+    "esquerdaBloco": 96,
+    "alinhamento": "start",
+    "entrelinha": 46.92,
+    "runs": [
+     {
+      "txt": "Causa raiz por área, liderança e perfil, o custo financeiro e um plano de ação priorizado.",
+      "cor": "rgb(74, 72, 70)",
+      "peso": "400",
+      "italico": false,
+      "fonte": "Onest, sans-serif",
+      "tam": 34,
+      "esp": 0
+     }
+    ]
+   },
+   {
+    "x": 136,
+    "y": 594.3125,
+    "w": 339.65625,
+    "h": 41,
+    "linhas": 1,
+    "larguraBloco": 419.65625,
+    "esquerdaBloco": 136,
+    "alinhamento": "start",
+    "entrelinha": 38.4,
+    "runs": [
+     {
+      "txt": "Falar com especialista",
+      "cor": "rgb(255, 255, 255)",
+      "peso": "700",
+      "italico": false,
+      "fonte": "Onest, sans-serif",
+      "tam": 32,
+      "esp": 0
+     }
+    ]
+   },
+   {
+    "x": 515.265625,
+    "y": 595.8125,
+    "w": 22.78125,
+    "h": 38,
+    "linhas": 1,
+    "larguraBloco": 58,
+    "esquerdaBloco": 497.65625,
+    "alinhamento": "start",
+    "entrelinha": 36,
+    "runs": [
+     {
+      "txt": "→",
+      "cor": "rgb(43, 42, 40)",
+      "peso": "800",
+      "italico": false,
+      "fonte": "Onest, sans-serif",
+      "tam": 30,
+      "esp": 0
+     }
+    ]
+   },
+   {
+    "x": 96,
+    "y": 731.3125,
+    "w": 57.078125,
+    "h": 28,
+    "linhas": 1,
+    "larguraBloco": 150,
+    "esquerdaBloco": 96,
+    "alinhamento": "start",
+    "entrelinha": 26.4,
+    "runs": [
+     {
+      "txt": "SITE",
+      "cor": "rgb(133, 101, 13)",
+      "peso": "800",
+      "italico": false,
+      "fonte": "Onest, sans-serif",
+      "tam": 22,
+      "esp": 2.2
+     }
+    ]
+   },
+   {
+    "x": 246,
+    "y": 724.8125,
+    "w": 232.265625,
+    "h": 41,
+    "linhas": 1,
+    "larguraBloco": 888,
+    "esquerdaBloco": 96,
+    "alinhamento": "start",
+    "entrelinha": 38.4,
+    "runs": [
+     {
+      "txt": "fairdata.com.br",
+      "cor": "rgb(43, 42, 40)",
+      "peso": "600",
+      "italico": false,
+      "fonte": "Onest, sans-serif",
+      "tam": 32,
+      "esp": 0
+     }
+    ]
+   },
+   {
+    "x": 96,
+    "y": 809.3125,
+    "w": 93.171875,
+    "h": 28,
+    "linhas": 1,
+    "larguraBloco": 150,
+    "esquerdaBloco": 96,
+    "alinhamento": "start",
+    "entrelinha": 26.4,
+    "runs": [
+     {
+      "txt": "E-MAIL",
+      "cor": "rgb(133, 101, 13)",
+      "peso": "800",
+      "italico": false,
+      "fonte": "Onest, sans-serif",
+      "tam": 22,
+      "esp": 2.2
+     }
+    ]
+   },
+   {
+    "x": 246,
+    "y": 802.8125,
+    "w": 287.296875,
+    "h": 41,
+    "linhas": 1,
+    "larguraBloco": 888,
+    "esquerdaBloco": 96,
+    "alinhamento": "start",
+    "entrelinha": 38.4,
+    "runs": [
+     {
+      "txt": "ola@fairjob.com.br",
+      "cor": "rgb(43, 42, 40)",
+      "peso": "600",
+      "italico": false,
+      "fonte": "Onest, sans-serif",
+      "tam": 32,
+      "esp": 0
+     }
+    ]
+   },
+   {
+    "x": 206,
+    "y": 1174,
+    "w": 545.046875,
+    "h": 40,
+    "linhas": 2,
+    "larguraBloco": 545.046875,
+    "esquerdaBloco": 206,
+    "alinhamento": "start",
+    "entrelinha": 31.2,
+    "runs": [
+     {
+      "txt": "fairdata",
+      "cor": "rgb(43, 42, 40)",
+      "peso": "400",
+      "italico": false,
+      "fonte": "Sniglet, sans-serif",
+      "tam": 32,
+      "esp": 0
+     },
+     {
+      "txt": " · inteligência de dados de pessoas",
+      "cor": "rgb(74, 72, 70)",
+      "peso": "600",
+      "italico": false,
+      "fonte": "Onest, sans-serif",
+      "tam": 26,
+      "esp": 0
+     }
+    ]
+   }
+  ]
+ }
+]

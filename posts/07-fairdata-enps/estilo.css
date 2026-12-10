@@ -1,0 +1,72 @@
+/* Post 07 · fairdata · O eNPS caiu três pontos. E agora?
+   Segue o manual de marca da fairdata (marca/fairdata): Onest, Sniglet só no nome, creme #EDECE5,
+   grafite do selo, amarelo, ouro profundo, marca-texto reto, sem numeração. */
+@font-face { font-family: "Onest"; src: url(../assets/fonts/Onest.ttf); font-weight: 100 900; }
+@font-face { font-family: "Sniglet"; src: url(../assets/fonts/Sniglet-Regular.ttf); font-weight: 400; }
+@page { size: 1080px 1350px; margin: 0; }
+
+:root { --grafite: #757170; --amarelo: #FFBE25; --ouro: #85650D; --creme: #EDECE5; --tinta: #2B2A28; --branco: #FFFFFF; }
+* { box-sizing: border-box; }
+body { margin: 0; background: #8a8a8a; -webkit-font-smoothing: antialiased; }
+h1, h2, h3, p, ul { margin: 0; }
+
+.slide { width: 1080px; height: 1350px; position: relative; overflow: hidden; display: flex; flex-direction: column;
+  padding: 150px 96px 112px; font-family: "Onest", sans-serif; break-after: page; }
+.creme { background: var(--creme); color: var(--tinta); --dest: var(--ouro); --texto2: #4A4846; --linha: rgba(43, 42, 40, .18); }
+.grafite { background: var(--grafite); color: var(--branco); --dest: var(--amarelo); --texto2: #F4F2EE; --linha: rgba(255, 255, 255, .32); }
+.tinta { background: var(--tinta); color: #F6F4EE; --dest: var(--amarelo); --texto2: #D3CFC6; --linha: rgba(246, 244, 238, .2); }
+
+.topo { position: absolute; top: 52px; left: 96px; right: 96px; font-size: 22px; font-weight: 600; letter-spacing: .02em; color: var(--texto2); }
+.rotulo { font-size: 24px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: var(--dest); margin: 0 0 26px; display: flex; align-items: center; gap: 18px; }
+.rotulo img { width: 72px; height: 72px; }
+.titulo { font-weight: 800; font-size: 92px; line-height: 1.0; letter-spacing: -.03em; }
+.titulo em { font-style: normal; color: var(--dest); }
+.texto { font-size: 38px; line-height: 1.38; margin-top: 44px; color: var(--texto2); }
+.texto b { color: inherit; font-weight: 700; }
+
+/* marca-texto reto, amarelo; a letra sobre ele é sempre tinta */
+.mt { background: var(--amarelo); color: var(--tinta); padding: .0em .14em; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+
+/* capa: tela do painel como cópia impressa colada */
+.impresso { position: relative; width: 780px; margin: 56px 0 0 20px; background: #FFFFFF; padding: 12px; box-shadow: 0 22px 44px rgba(0, 0, 0, .24); transform: rotate(-2deg); }
+.impresso img { display: block; width: 100%; }
+.impresso::before, .impresso::after { content: ""; position: absolute; top: -22px; width: 150px; height: 44px; background: rgba(255, 190, 37, .55); box-shadow: 0 1px 3px rgba(0, 0, 0, .12); }
+.impresso::before { left: 36px; transform: rotate(-7deg); }
+.impresso::after { right: 36px; transform: rotate(6deg); }
+.exemplo { margin: 34px 0 40px 24px; font-size: 20px; font-weight: 600; color: var(--texto2); opacity: .85; }
+.capa .titulo { font-size: 100px; }
+.capa .apoio { font-size: 34px; line-height: 1.35; margin-top: 30px; color: var(--texto2); }
+
+/* chips */
+.chips { display: flex; flex-wrap: wrap; gap: 18px; margin-top: 56px; }
+.chip { font-size: 34px; font-weight: 700; padding: 16px 36px 18px; border-radius: 999px; }
+.chip.o { border: 3.5px solid currentColor; }
+.chip.g { background: var(--grafite); color: var(--branco); }
+.chip.a { background: var(--amarelo); color: var(--tinta); }
+
+/* mapa de calor ilustrativo, sem dado: só a forma da pergunta */
+.mapa { display: grid; grid-template-columns: repeat(6, 1fr); gap: 12px; margin-top: 60px; }
+.mapa i { aspect-ratio: 1; border-radius: 10px; background: rgba(255, 190, 37, .22); display: block; }
+.mapa i.p { background: rgba(255, 190, 37, .5); }
+.mapa i.q { background: var(--grafite); color: var(--amarelo); font: 800 64px/1 "Onest"; display: grid; place-items: center; font-style: normal; }
+
+/* quadro de dimensões */
+.dim { margin-top: 52px; border-top: 1.5px solid var(--linha); }
+.dim li { list-style: none; padding: 26px 0; border-bottom: 1.5px solid var(--linha); font-size: 44px; font-weight: 700; letter-spacing: -.01em; display: flex; align-items: center; gap: 24px; }
+.dim li::before { content: ""; width: 20px; height: 20px; border-radius: 50%; background: var(--grafite); flex: none; }
+.dim li.f::before { background: var(--amarelo); }
+
+/* custo */
+.custo { font-size: 280px; font-weight: 800; letter-spacing: -.05em; line-height: 1; color: var(--amarelo); margin: 56px 0 0; }
+
+/* convite */
+.botao { display: inline-flex; align-items: center; gap: 22px; margin-top: 56px; padding: 18px 18px 18px 40px; border-radius: 999px; background: var(--grafite); color: #FFFFFF; font-size: 32px; font-weight: 700; }
+.botao i { font-style: normal; display: inline-flex; align-items: center; justify-content: center; width: 58px; height: 58px; border-radius: 50%; background: var(--amarelo); color: var(--tinta); font-size: 30px; font-weight: 800; }
+.contato { margin: 44px 0 0; padding: 0; list-style: none; }
+.contato li { display: grid; grid-template-columns: 150px 1fr; padding: 18px 0; border-top: 1.5px solid var(--linha); font-size: 32px; font-weight: 600; }
+.contato li:last-child { border-bottom: 1.5px solid var(--linha); }
+.contato small { font-size: 22px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: var(--dest); align-self: center; }
+.assinatura { display: flex; align-items: center; gap: 22px; margin-top: auto; font-size: 26px; font-weight: 600; color: var(--texto2); }
+.assinatura img { width: 88px; height: 88px; }
+.assinatura .sn { font-family: "Sniglet", sans-serif; font-weight: 400; font-size: 32px; color: var(--tinta); }
+.nb { white-space: nowrap; }
