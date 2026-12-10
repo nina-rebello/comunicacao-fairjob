@@ -60,8 +60,8 @@ h1, h2, h3, p, ul { margin: 0; }
 .custo { font-size: 280px; font-weight: 800; letter-spacing: -.05em; line-height: 1; color: var(--amarelo); margin: 56px 0 0; }
 
 /* convite */
-.botao { display: inline-flex; align-items: center; gap: 22px; margin-top: 56px; padding: 18px 18px 18px 40px; border-radius: 999px; background: var(--grafite); color: #FFFFFF; font-size: 32px; font-weight: 700; }
-.botao i { font-style: normal; display: inline-flex; align-items: center; justify-content: center; width: 58px; height: 58px; border-radius: 50%; background: var(--amarelo); color: var(--tinta); font-size: 30px; font-weight: 800; }
+.botao { display: inline-flex; align-items: center; gap: 16px; margin-top: 52px; padding: 16px 32px 16px 34px; border-radius: 999px; border: 1.5px solid var(--grafite); color: var(--tinta); font-size: 27px; font-weight: 500; }
+.botao i { font-style: normal; font-size: 28px; font-weight: 500; color: var(--ouro); }
 .contato { margin: 44px 0 0; padding: 0; list-style: none; }
 .contato li { display: grid; grid-template-columns: 150px 1fr; padding: 18px 0; border-top: 1.5px solid var(--linha); font-size: 32px; font-weight: 600; }
 .contato li:last-child { border-bottom: 1.5px solid var(--linha); }
