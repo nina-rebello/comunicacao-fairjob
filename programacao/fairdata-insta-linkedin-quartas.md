@@ -1,6 +1,6 @@
 # Programação da fairdata · Instagram e LinkedIn · toda quarta
 
-Mesmo post nas duas redes, toda quarta, de 16/12/2026 a 03/03/2027 (12 posts). Todo o conteúdo parte do site da fairdata (fairdata.com.br, que redireciona para fairjob.com.br/fairdata) e do levantamento do post 04. Os quatro rastreadores, o método e as respostas do FAQ viram um post cada um, para aprofundar o que o post 04 apresentou de uma vez.
+Mesmo post nas duas redes, toda quarta, de 16/12/2026 a 10/03/2027 (13 posts). Todo o conteúdo parte do site da fairdata (fairdata.com.br, que redireciona para fairjob.com.br/fairdata) e do levantamento do post 04. Os quatro rastreadores, o método e as respostas do FAQ viram um post cada um, para aprofundar o que o post 04 apresentou de uma vez.
 
 ## Como funciona
 
@@ -8,7 +8,7 @@ Mesmo post nas duas redes, toda quarta, de 16/12/2026 a 03/03/2027 (12 posts). T
 - **Legenda adaptada:** Instagram curta, com o link na bio; LinkedIn mais completa, com o link no primeiro comentário.
 - **Horário:** 7:30, como no cronograma da fairhealth.
 - **Conta:** assumi @fairjob.br, como nos posts 04 a 06. Se a fairdata tiver conta própria, só muda o nome na barra do topo.
-- **Chamada:** convite tradicional (falar com um especialista, com site e e-mail no slide); os posts de salvamento pedem para salvar; o de fim de ano não tem chamada comercial.
+- **Chamada:** convite tradicional (falar com um especialista, com site e e-mail no slide); os posts de salvamento pedem para salvar; o de boas festas (23/12) e o de 10/03 não têm chamada comercial.
 - **Imagens:** os prints do app são os do post 04 (`posts/04-fairdata/img`), sempre identificados como exemplo.
 
 ## Calendário
@@ -16,7 +16,7 @@ Mesmo post nas duas redes, toda quarta, de 16/12/2026 a 03/03/2027 (12 posts). T
 | Data | Bloco | Pauta | Formato |
 | --- | --- | --- | --- |
 | 16/12 | O que falta | O que o eNPS não diz | Carrossel 4:5, 6 slides |
-| 23/12 | Método | Poucos e bons indicadores | Carrossel 4:5, 4 slides |
+| 23/12 | Boas festas | Árvore de Natal do ecossistema | Imagem única 4:5 |
 | 30/12 | Virada do ano | As 5 perguntas que o seu dado precisa responder em 2027 | Carrossel 4:5, 7 slides |
 | 06/01 | Rastreador 1 | Bem-estar organizacional | Carrossel 4:5, 6 slides |
 | 13/01 | Rastreador 2 | Saúde mental e o PGR da NR-1 | Carrossel 4:5, 7 slides |
@@ -27,6 +27,7 @@ Mesmo post nas duas redes, toda quarta, de 16/12/2026 a 03/03/2027 (12 posts). T
 | 17/02 | Do dado ao plano | OKRs de bem-estar na linguagem do CFO | Carrossel 4:5, 6 slides |
 | 24/02 | Ciclo | O dado que alimenta o resto | Carrossel 4:5, 6 slides |
 | 03/03 | Começar | Da contratação à primeira pesquisa | Carrossel 4:5, 6 slides |
+| 10/03 | Método | Poucos e bons indicadores | Carrossel 4:5, 4 slides |
 
 ## Cada post
 
@@ -48,21 +49,21 @@ Mesmo post nas duas redes, toda quarta, de 16/12/2026 a 03/03/2027 (12 posts). T
 
 **Cuidados:** Não chamar a fairdata de pesquisa de clima. Não comparar com concorrente pelo nome.
 
-### 23/12 · Poucos e bons indicadores
+### 23/12 · Boas festas
 
-**Bloco:** Método · **Formato:** Carrossel 4:5, 4 slides
+**Bloco:** Boas festas · **Formato:** Imagem única 4:5 (1080x1350)
 
-**Gancho da capa:** Pesquisar mais não é pesquisar melhor.
+**Gancho:** Boas festas do ecossistema fairjob.
 
-**Roteiro:** 1 Capa. 2 Muitas empresas já têm pesquisas demais. 3 Poucos e bons indicadores valem mais que um grande volume de KPIs. 4 Por isso todo projeto começa com uma curadoria do que já roda, e pesquisas mais curtas e regulares evitam sobrecarregar o colaborador.
+**Roteiro:** Árvore de Natal ilustrada. A estrela no topo é o logo da fairjob; as bolas na árvore são os logos da fairhealth, fairdata, fairedu e fairtrust. Frase curta de boas festas.
 
-**Fonte no site:** Site fairdata.com.br (fairjob.com.br/fairdata), FAQ (sobrecarga de pesquisas)
+**Fonte no site:** Não se aplica.
 
-**Direção da legenda:** Post leve de fim de ano, sem promoção. Boas festas no último slide.
+**Direção da legenda:** Post leve de fim de ano, sem promoção. Agradecer e desejar boas festas em nome do ecossistema.
 
 **Chamada:** Sem chamada comercial
 
-**Material:** Texto sobre fundo liso
+**Material:** Ilustração da árvore e logos em `posts/assets/logos`
 
 **Cuidados:** Nenhum.
 
@@ -245,6 +246,24 @@ Mesmo post nas duas redes, toda quarta, de 16/12/2026 a 03/03/2027 (12 posts). T
 **Material:** Texto sobre fundo liso
 
 **Cuidados:** O site diz que ainda não integra por API: não prometer integração.
+
+### 10/03 · Poucos e bons indicadores
+
+**Bloco:** Método · **Formato:** Carrossel 4:5, 4 slides
+
+**Gancho da capa:** Pesquisar mais não é pesquisar melhor.
+
+**Roteiro:** 1 Capa. 2 Muitas empresas já têm pesquisas demais. 3 Poucos e bons indicadores valem mais que um grande volume de KPIs. 4 Por isso todo projeto começa com uma curadoria do que já roda, e pesquisas mais curtas e regulares evitam sobrecarregar o colaborador.
+
+**Fonte no site:** Site fairdata.com.br (fairjob.com.br/fairdata), FAQ (sobrecarga de pesquisas)
+
+**Direção da legenda:** Post leve, sem promoção. Fechar com a ideia de menos ruído e mais clareza. (Saiu de 23/12, que virou o post de boas festas.)
+
+**Chamada:** Sem chamada comercial
+
+**Material:** Texto sobre fundo liso
+
+**Cuidados:** Nenhum.
 
 ## Do site, não usar
 
