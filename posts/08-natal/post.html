@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Post 08 · Boas festas · fairjob</title>
+<style>
+@font-face { font-family: "Onest"; src: url(../assets/fonts/Onest.ttf); font-weight: 100 900; }
+@page { size: 1080px 1350px; margin: 0; }
+* { box-sizing: border-box; }
+body { margin: 0; background: #888; }
+.slide { width: 1080px; height: 1350px; position: relative; overflow: hidden; font-family: "Onest", sans-serif; }
+svg { display: block; }
+text { font-family: "Onest", sans-serif; }
+</style>
+</head>
+<body>
+<!-- Selo postal de Natal. Estrela = logo fairjob; bolas = logos fairhealth, fairedu, fairtrust e fairdata. -->
+<section class="slide">
+<svg id="arte" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080" height="1350" viewBox="0 0 1080 1350"></svg>
+</section>
+<script>
+const VERDE = '#1D4A2A', CREME = '#F3EBDA', ARV1 = '#1F5A33', ARV2 = '#2C6E3F', OURO = '#E2B23C', TINTA = '#1D2B20';
+const L = '../assets/logos/';
+let s = '';
+// fundo
+s += `<rect width="1080" height="1350" fill="${VERDE}"/>`;
+// selo
+const X0 = 110, Y0 = 110, W = 860, H = 1130;
+s += `<rect x="${X0}" y="${Y0}" width="${W}" height="${H}" fill="${CREME}"/>`;
+// serrilhado
+const R = 22;
+for (let k = 0; k < 10; k++) { const x = X0 + 43 + 86 * k; s += `<circle cx="${x}" cy="${Y0}" r="${R}" fill="${VERDE}"/><circle cx="${x}" cy="${Y0 + H}" r="${R}" fill="${VERDE}"/>`; }
+for (let k = 0; k < 13; k++) { const y = Y0 + H / 26 + (H / 13) * k; s += `<circle cx="${X0}" cy="${y}" r="${R}" fill="${VERDE}"/><circle cx="${X0 + W}" cy="${y}" r="${R}" fill="${VERDE}"/>`; }
+// filete interno
+s += `<rect x="${X0 + 44}" y="${Y0 + 44}" width="${W - 88}" height="${H - 88}" fill="none" stroke="${VERDE}" stroke-opacity=".35" stroke-width="2"/>`;
+// árvore (camadas arredondadas, de cima para baixo)
+const cx = 540;
+const camadas = [ [330, 200, 112, ARV1], [398, 330, 128, ARV2], [482, 460, 142, ARV1], [582, 590, 158, ARV2], [698, 700, 174, ARV1] ];
+s += `<rect x="${cx - 34}" y="850" width="68" height="86" rx="10" fill="#6B4A2E"/>`;
+for (const [y, w, h, c] of camadas) s += `<rect x="${cx - w / 2}" y="${y}" width="${w}" height="${h}" rx="${h / 2}" fill="${c}"/>`;
+// bolas (logos) com argola e fio
+const bolas = [ ['fairhealth.png', 462, 480, 104], ['fairedu.png', 636, 612, 114], ['fairtrust.png', 432, 748, 124], ['fairdata.png', 654, 806, 132] ];
+for (const [img, bx, by, d] of bolas) {
+  const r = d / 2;
+  s += `<line x1="${bx}" y1="${by - r - 24}" x2="${bx}" y2="${by - r - 8}" stroke="${OURO}" stroke-width="3"/>`;
+  s += `<rect x="${bx - 14}" y="${by - r - 14}" width="28" height="16" rx="4" fill="${OURO}"/>`;
+  s += `<circle cx="${bx}" cy="${by}" r="${r + 5}" fill="${CREME}"/>`;
+  s += `<image href="${L}${img}" x="${bx - r}" y="${by - r}" width="${d}" height="${d}"/>`;
+}
+// estrela = logo fairjob (estrela dourada de cinco pontas atrás do logo)
+const sx = cx, sy = 298, sr = 62, RO = 124, RI = 62;
+let pts = [];
+for (let i = 0; i < 10; i++) { const ang = -Math.PI / 2 + i * Math.PI / 5, r = i % 2 === 0 ? RO : RI; pts.push((sx + Math.cos(ang) * r).toFixed(1) + ',' + (sy + Math.sin(ang) * r).toFixed(1)); }
+s += `<polygon points="${pts.join(' ')}" fill="${OURO}" stroke="${OURO}" stroke-width="16" stroke-linejoin="round"/>`;
+s += `<circle cx="${sx}" cy="${sy}" r="${sr + 5}" fill="${CREME}"/>`;
+s += `<image href="${L}fairjob.png" x="${sx - sr}" y="${sy - sr}" width="${sr * 2}" height="${sr * 2}"/>`;
+// brilhos
+function brilho(x, y, t, c) { return `<path d="M${x} ${y - t} Q${x} ${y} ${x + t} ${y} Q${x} ${y} ${x} ${y + t} Q${x} ${y} ${x - t} ${y} Q${x} ${y} ${x} ${y - t}Z" fill="${c}"/>`; }
+s += brilho(238, 300, 24, OURO) + brilho(850, 380, 30, OURO) + brilho(214, 640, 18, OURO) + brilho(880, 700, 22, OURO) + brilho(318, 930, 16, OURO) + brilho(790, 920, 20, OURO);
+// texto
+s += `<text x="170" y="1040" font-size="96" font-weight="800" fill="${VERDE}" letter-spacing="-2">Boas festas.</text>`;
+s += `<text x="172" y="1100" font-size="34" font-weight="400" fill="${TINTA}" fill-opacity=".8">Que 2027 seja um ano de jogo limpo.</text>`;
+s += `<text x="172" y="1164" font-size="21" font-weight="700" fill="${ARV2}" letter-spacing="3.2">ECOSSISTEMA FAIRJOB</text>`;
+s += `<text x="910" y="1164" font-size="21" font-weight="700" fill="${ARV2}" letter-spacing="3.2" text-anchor="end">2026</text>`;
+// barra do topo
+s += `<text x="110" y="70" font-size="22" font-weight="600" fill="${CREME}" fill-opacity=".85" letter-spacing=".4">@fairjob.br</text>`;
+// grão de papel
+s += `<filter id="g" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="4"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .9 -.35"/></filter><rect width="1080" height="1350" filter="url(#g)" opacity=".22"/>`;
+document.getElementById('arte').innerHTML = s;
+</script>
+</body>
+</html>
