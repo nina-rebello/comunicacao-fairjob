@@ -28,7 +28,7 @@ h1, h2, h3, p, ul { margin: 0; }
 .mt { background: var(--amarelo); color: var(--tinta); padding: .0em .14em; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
 
 /* capa: tela do painel como cópia impressa colada */
-.impresso { position: relative; width: 780px; margin: 56px 0 0 20px; background: #FFFFFF; padding: 12px; box-shadow: 0 22px 44px rgba(0, 0, 0, .24); transform: rotate(-2deg); }
+.impresso { position: relative; width: 900px; margin: 170px 0 0 0; background: #FFFFFF; padding: 12px; box-shadow: 0 22px 44px rgba(0, 0, 0, .24); transform: rotate(-2deg); }
 .impresso img { display: block; width: 100%; }
 .impresso::before, .impresso::after { content: ""; position: absolute; top: -22px; width: 150px; height: 44px; background: rgba(255, 190, 37, .55); box-shadow: 0 1px 3px rgba(0, 0, 0, .12); }
 .impresso::before { left: 36px; transform: rotate(-7deg); }
