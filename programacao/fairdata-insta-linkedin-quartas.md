@@ -55,7 +55,7 @@ Mesmo post nas duas redes, toda quarta, de 16/12/2026 a 10/03/2027 (13 posts). T
 
 **Gancho:** Boas festas do ecossistema fairjob.
 
-**Roteiro:** Árvore de Natal ilustrada. A estrela no topo é o logo da fairjob; as bolas na árvore são os logos da fairhealth, fairdata, fairedu e fairtrust. Frase curta de boas festas.
+**Roteiro:** Selo de Natal ilustrado (arte final da Nina em `posts/08-natal/arte-final.jpg`). A estrela no topo é o logo da fairjob; as bolas na árvore são os logos da fairhealth, fairdata, fairedu e fairtrust. Frase curta de boas festas.
 
 **Fonte no site:** Não se aplica.
 
