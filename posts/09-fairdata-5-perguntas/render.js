@@ -1,5 +1,5 @@
 // Exporta um carrossel (seções .slide de 1080x1350) em slide-N.png e num PDF para o LinkedIn.
-// Uso: node posts/09-fairdata-5-perguntas/render.js carrossel-7.html
+// Uso: node posts/09-fairdata-5-perguntas/render.js carrossel-6.html
 const fs = require('fs');
 const path = require('path');
 const { chromium } = require('playwright');
