@@ -119,22 +119,21 @@ h1, h2, h3, p, ul { margin: 0; }
 .grafite .tag.f::before { background: var(--tinta); }
 .grafite .perg { color: #fff; }
 .grafite .apoio2 { color: #F4F2EE; }
-/* slide 4: duas situações */
+
+/* slide 3: pílulas fantasma lisas, sem faixa interna */
+.grafite .fantasma::after { display: none; }
+.grafite .fantasma { background: rgba(255,255,255,.12); }
+/* rótulos pequenos em branco sobre grafite (amarelo só em título grande) */
+.grafite .rotulo { color: #F4F2EE; }
+/* slide 4: duas situações, só tipografia e linhas */
 .gigante { font-size: 330px; margin-top: 40px; }
-.duas { margin-top: 56px; border: 0; display: grid; gap: 20px; }
-.duas > div { display: grid; grid-template-columns: 76px 1fr; gap: 28px; align-items: start; padding: 32px 34px 34px; border: 0; border-radius: 22px; }
-.duas .sim { background: rgba(255,190,37,.16); outline: 2px solid var(--amarelo); outline-offset: -2px; }
-.duas .nao { background: rgba(246,244,238,.06); }
-.duas b { width: 76px; height: 76px; border-radius: 50%; display: grid; place-items: center; }
-.duas b svg { width: 40px; height: 40px; }
-.duas .sim b { background: var(--amarelo); }
-.duas .nao b { border: 2.5px solid #8C8883; }
-.duas p { font-size: 32px; line-height: 1.32; font-weight: 500; color: #F6F4EE; }
-.duas small { display: block; margin-bottom: 8px; font-size: 24px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--amarelo); }
-.duas .nao small { color: #B9B4AB; }
-.hm i { height: 54px; }
-.hm .g { padding: 20px 0 4px; }
+.duas { margin-top: 70px; display: grid; gap: 38px; border: 0; }
+.duas > div { display: block; padding: 4px 0 4px 34px; border: 0; border-left: 5px solid rgba(255,255,255,.35); }
+.duas .sim { border-left-color: var(--amarelo); }
+.duas small { display: block; margin-bottom: 12px; font-size: 25px; font-weight: 800; letter-spacing: .09em; text-transform: uppercase; color: #fff; }
+.duas p { font-size: 36px; line-height: 1.3; font-weight: 500; color: #fff; }
+.duas .nao small, .duas .nao p { opacity: .8; }
+.salvar { margin-top: 48px; }
 .grafite .tag { color: var(--tinta); }
-.duas p { font-size: 34px; }
-.duas { margin-top: 64px; gap: 24px; }
-.hm i { height: 66px; }
+.hm i { height: 84px; }
+.hm .g { padding: 30px 0 8px; }
