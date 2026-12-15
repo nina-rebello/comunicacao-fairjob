@@ -4,6 +4,7 @@ Mesmo post nas duas redes, toda quarta, de 16/12/2026 a 10/03/2027 (13 posts). T
 
 ## Como funciona
 
+- **Limite de slides:** no máximo 6 por carrossel (regra da Nina, 15/12/2026). Os roteiros de 30/12, 13/01 e 10/02 tinham 7 e foram condensados para 6.
 - **Arte única:** carrossel 4:5 (1080x1350) no template do post 04. No LinkedIn sobe como documento (PDF); no Instagram, como carrossel.
 - **Legenda adaptada:** Instagram curta, com o link na bio; LinkedIn mais completa, com o link no primeiro comentário.
 - **Horário:** 7:30, como no cronograma da fairhealth.
@@ -17,13 +18,13 @@ Mesmo post nas duas redes, toda quarta, de 16/12/2026 a 10/03/2027 (13 posts). T
 | --- | --- | --- | --- |
 | 16/12 | O que falta | O que o eNPS não diz | Carrossel 4:5, 6 slides |
 | 23/12 | Boas festas | Árvore de Natal do ecossistema | Imagem única 4:5 |
-| 30/12 | Virada do ano | As 5 perguntas que o seu dado precisa responder em 2027 | Carrossel 4:5, 7 slides |
+| 30/12 | Virada do ano | As 5 perguntas que o seu dado precisa responder em 2027 | Carrossel 4:5, 6 slides |
 | 06/01 | Rastreador 1 | Bem-estar organizacional | Carrossel 4:5, 6 slides |
-| 13/01 | Rastreador 2 | Saúde mental e o PGR da NR-1 | Carrossel 4:5, 7 slides |
+| 13/01 | Rastreador 2 | Saúde mental e o PGR da NR-1 | Carrossel 4:5, 6 slides |
 | 20/01 | Rastreador 3 | Segurança psicológica | Carrossel 4:5, 6 slides |
 | 27/01 | Rastreador 4 | Diversidade e inclusão | Carrossel 4:5, 6 slides |
 | 03/02 | Confiança | Como o anonimato é garantido | Carrossel 4:5, 6 slides |
-| 10/02 | Do dado ao plano | Análise de causa-raiz | Carrossel 4:5, 7 slides |
+| 10/02 | Do dado ao plano | Análise de causa-raiz | Carrossel 4:5, 6 slides |
 | 17/02 | Do dado ao plano | OKRs de bem-estar na linguagem do CFO | Carrossel 4:5, 6 slides |
 | 24/02 | Ciclo | O dado que alimenta o resto | Carrossel 4:5, 6 slides |
 | 03/03 | Começar | Da contratação à primeira pesquisa | Carrossel 4:5, 6 slides |
@@ -69,11 +70,11 @@ Mesmo post nas duas redes, toda quarta, de 16/12/2026 a 10/03/2027 (13 posts). T
 
 ### 30/12 · As 5 perguntas que o seu dado precisa responder em 2027
 
-**Bloco:** Virada do ano · **Formato:** Carrossel 4:5, 7 slides
+**Bloco:** Virada do ano · **Formato:** Carrossel 4:5, 6 slides
 
 **Gancho da capa:** Antes de 2027: o seu dado responde estas 5 perguntas?
 
-**Roteiro:** 1 Capa. 2 Onde está o problema: em qual área? 3 Com quem: em qual liderança? 4 Por quê: qual dimensão do bem-estar? 5 Quanto custa? 6 O que fazer primeiro? 7 Salve este post.
+**Roteiro:** 1 Capa. 2 Onde está o problema, e com quem (área e liderança). 3 Por quê (dimensão do bem-estar). 4 Quanto custa. 5 O que fazer primeiro. 6 Quantas o seu dado já responde? Salve e comente.
 
 **Fonte no site:** Site fairdata.com.br (fairjob.com.br/fairdata) (por área, por liderança, com custo financeiro quantificado)
 
@@ -105,7 +106,7 @@ Mesmo post nas duas redes, toda quarta, de 16/12/2026 a 10/03/2027 (13 posts). T
 
 ### 13/01 · Saúde mental e o PGR da NR-1
 
-**Bloco:** Rastreador 2 · **Formato:** Carrossel 4:5, 7 slides
+**Bloco:** Rastreador 2 · **Formato:** Carrossel 4:5, 6 slides
 
 **Gancho da capa:** O PGR de risco psicossocial não é impressão. É dado.
 
@@ -119,7 +120,7 @@ Mesmo post nas duas redes, toda quarta, de 16/12/2026 a 10/03/2027 (13 posts). T
 
 **Material:** Print do mapa de risco (img/print-risco-dimensao.png), como exemplo
 
-**Cuidados:** Conferir a situação da NR-1 na semana (liminar do STF sobre as multas, prevista até o fim de dezembro). Não usar "100% aderente": usar "estruturado para os requisitos de mapeamento da NR-1".
+**Cuidados:** Conferir a situação da NR-1 na semana (liminar do STF sobre as multas, prevista até o fim de dezembro). Não usar "100% aderente": usar "estruturado para os requisitos de mapeamento da NR-1". Roteiro original tinha 7 slides: condensar para 6 (limite).
 
 ### 20/01 · Segurança psicológica
 
@@ -177,7 +178,7 @@ Mesmo post nas duas redes, toda quarta, de 16/12/2026 a 10/03/2027 (13 posts). T
 
 ### 10/02 · Análise de causa-raiz
 
-**Bloco:** Do dado ao plano · **Formato:** Carrossel 4:5, 7 slides
+**Bloco:** Do dado ao plano · **Formato:** Carrossel 4:5, 6 slides
 
 **Gancho da capa:** Sem causa-raiz, o plano de ação é um chute. E o CFO sabe disso.
 
@@ -191,7 +192,7 @@ Mesmo post nas duas redes, toda quarta, de 16/12/2026 a 10/03/2027 (13 posts). T
 
 **Material:** Print do painel de causas-raiz (img/painel-topo.png)
 
-**Cuidados:** Explicar "stop loss" em uma frase simples, que ainda precisa vir dos fundadores.
+**Cuidados:** Explicar "stop loss" em uma frase simples, que ainda precisa vir dos fundadores. Roteiro original tinha 7 slides: condensar para 6 (limite).
 
 ### 17/02 · OKRs de bem-estar na linguagem do CFO
 

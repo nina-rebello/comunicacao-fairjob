@@ -68,6 +68,8 @@ Fórmulas de título que funcionam nas referências:
 
 ### Versão curta: 6 slides (preferência da equipe)
 
+**Limite: nenhum carrossel passa de 6 slides** (regra da Nina, 15/12/2026). O mapa de 10 slides abaixo só vale como referência de passo a passo; condense para 6.
+
 A equipe prefere carrosséis mais diretos (decisão de 27/10). Por padrão, use a
 versão curta e deixe o mapa de 10 slides para temas que pedem passo a passo.
 
